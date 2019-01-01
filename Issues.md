@@ -1,0 +1,28 @@
+We use GitHub issues for managing [bugs](https://github.com/symlex/symlex/labels/bug), [ideas](https://github.com/symlex/symlex/labels/idea), [todos](https://github.com/symlex/symlex/labels/todo) and [epics](https://github.com/symlex/symlex/labels/epic) (collection of todos). There is no Kanban or Scrum board, simply pick a todo you would like to work on and tell us about it.
+
+**Since we are already pretty much feature-complete for our own needs, it is well possible that you won't find any open issues.**
+Issues labeled [help wanted](https://github.com/symlex/symlex/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) / [easy](https://github.com/symlex/symlex/issues?q=is%3Aissue+is%3Aopen+label%3Aeasy) can be good (first) contributions otherwise. 
+
+### User Stories ###
+
+Start the description of new ideas and todos with a [user story](https://en.wikipedia.org/wiki/User_story) similar to this: 
+
+<tt>As a [type of person] I'd like to be able to [do something] so that I can [get some result].</tt>
+
+That makes it easier for others to understand who wants what and why. It can take a lot of time to read between the lines otherwise. It takes even more time if the wrong thing gets done.
+
+Issues should therefore contain a list of acceptance criteria that clearly define when a story is done so that it can be properly implemented and tested. Use MAY, SHOULD and MUST as keywords to indicate priorities. This [Markdown](https://help.github.com/articles/basic-writing-and-formatting-syntax/) example renders with [clickable checkboxes](https://help.github.com/articles/about-task-lists/):
+
+```
+Acceptance Criteria:
+- [ ] "Log In" button MUST be visible on /login page
+- [ ] "Log In" button MAY be disabled if password field is empty
+- [ ] Page SHOULD use existing Vuetify components
+- [ ] Login MUST work in latest Firefox, Safari and Chrome
+```
+
+> It is fundamentally the confusion between effectiveness and efficiency that stands between doing the right things and doing things right. There is surely nothing quite so useless as doing with great efficiency what should not be done at all.<br>— <cite>Peter Drucker</cite>
+
+Next: **[[Pull Requests]]**
+
+[[Back to Getting Started|Getting Started]]
