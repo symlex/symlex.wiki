@@ -22,7 +22,7 @@ Remember: You have to go slow before you can go fast. Keep it simple. Done is be
 ## Test Coverage [![Test Coverage](https://codecov.io/gh/symlex/symlex-core/branch/master/graph/badge.svg)](https://codecov.io/gh/symlex/symlex-core) ##
 [Test coverage](https://martinfowler.com/bliki/TestCoverage.html) is a useful tool for finding untested parts of our codebase. Test coverage is of little use as a numeric statement of how good our tests are.
 
-A coverage log file is automatically created by PHPUnit and sent to [Codecov][https://codecov.io/gh/symlex/symlex-core] every time our project was successfully built and tested on [Travis CI](https://travis-ci.org/symlex/symlex-core). Codecov provides a beautiful UI for displaying coverage reports and renders a badge showing the current test coverage. Custom settings for our report are located in [codecov.yml](https://github.com/symlex/symlex-core/blob/master/codecov.yml). For example, `range: 50..90` means the badge will be green if coverage is >= 90% and red if it is <= 50%.
+A coverage log file is automatically created by PHPUnit and sent to [Codecov](https://codecov.io/gh/symlex/symlex-core) every time our project was successfully built and tested on [Travis CI](https://travis-ci.org/symlex/symlex-core). Codecov provides a beautiful UI for displaying coverage reports and renders a badge showing the current test coverage. Custom settings for our report are located in [codecov.yml](https://github.com/symlex/symlex-core/blob/master/codecov.yml). For example, `range: 50..90` means the badge will be green if coverage is >= 90% and red if it is <= 50%.
 
 Remember: We strive for complete test coverage. Code that cannot be tested is flawed.
 
