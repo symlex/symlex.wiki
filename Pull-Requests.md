@@ -1,4 +1,4 @@
-Because we want to create the best possible product for our users, we have a set of guidelines which ensure that all source code contributions are acceptable. They are not intended as a filter or barrier to participation. If you are unfamiliar with open source development on GitHub, we will help you. Our documentation is mostly kept outside of the main repository in [symlex/symlex-docs](https://github.com/symlex/symlex-docs/) so that the commit log doesn't get cluttered with lots of small text changes.
+Because we want to create the best possible product for our users, we have a set of guidelines which ensure that all source code contributions are acceptable. They are not intended as a filter or barrier to participation. If you are unfamiliar with open source development on GitHub, we will help you. Our [[documentation]] is mostly kept outside of the main repository in [symlex/symlex-docs](https://github.com/symlex/symlex-docs/) so that the commit log doesn't get cluttered with lots of small text changes.
 
 To submit new code, follow these steps:
 
@@ -32,7 +32,7 @@ To submit new code, follow these steps:
     * `git push -u origin feature/your_feature_name`
   * **[Create a pull request](https://help.github.com/articles/creating-a-pull-request/)** with a helpful description of what it does.
   * Wait for our code review and fix remaining issues, if any.
-  * Write documentation if you are adding new features or changing functionality. Our framework documentation is hosted on [docs.symlex.org](https://docs.symlex.org/en/latest/) and automatically updates whenever changes are pushed to the repository.
+  * Write [[documentation]] if you are adding new features or changing functionality. Our framework documentation is hosted on [docs.symlex.org](https://docs.symlex.org/en/latest/) and automatically updates whenever changes are pushed to the repository.
 
 *Note: You can also create a pull request if your changes are not complete / working yet. Simply let us know that it is in progress, so that we don't try to merge it. We can help you with a code review or other feedback, if needed.*
 
