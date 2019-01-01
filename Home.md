@@ -11,7 +11,6 @@ Issues labeled [help wanted](https://github.com/symlex/symlex/labels/help%20want
 + [[Getting Started]] - information necessary to get you started as contributor
   + [[Setup]] - how to set up your development environment
   + [[Directories]] - directory overview
-  + [[Configuration]] - configuration parameters and methods
   + [[Tests]] - unit and acceptance testing
   + [[Issues]] - bugs, ideas, epics and todos
   + [[Pull Requests]] - how to submit code or documentation
