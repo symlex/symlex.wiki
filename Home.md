@@ -1,5 +1,4 @@
-This Wiki contains information targeted to contributors. Our framework documentation can be found on [docs.symlex.org](https://docs.symlex.org/en/latest/). 
-
+Our complete framework documentation can be found on **[docs.symlex.org](https://docs.symlex.org/en/latest/)**. 
 Feel free to send an e-mail to [hello@symlex.org](mailto:hello@symlex.org) if you have any questions, 
 need [commercial support](https://blog.liquidbytes.net/contact/) or just want to say hello.
 
@@ -8,6 +7,7 @@ Issues labeled [help wanted](https://github.com/symlex/symlex/labels/help%20want
 [easy](https://github.com/symlex/symlex/labels/easy) can be good (first) contributions otherwise.
 
 ## Developer Guide ☕️ ##
+
 + [[Getting Started]] - information necessary to get you started as contributor
   + [[Setup]] - how to set up your development environment
   + [[Directories]] - directory overview
