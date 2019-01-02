@@ -1,6 +1,4 @@
 Our complete framework documentation can be found on **[docs.symlex.org](https://docs.symlex.org/en/latest/)**. 
-Feel free to send an e-mail to [hello@symlex.org](mailto:hello@symlex.org) if you have any questions, 
-need [commercial support](https://blog.liquidbytes.net/contact/) or just want to say hello.
 
 Since we are already pretty much feature-complete for our own needs, it is well possible that you won't find any open issues.
 Issues labeled [help wanted](https://github.com/symlex/symlex/labels/help%20wanted) /
@@ -18,3 +16,8 @@ Issues labeled [help wanted](https://github.com/symlex/symlex/labels/help%20want
   + [[Documentation]] - godoc and docs.photoprism.org
 + [[Infrastructure]] - infrastructure overview and domains
 + [[FAQ]] - frequently asked questions
+
+## Questions? ##
+
+Feel free to send an e-mail to [hello@symlex.org](mailto:hello@symlex.org) if you have any questions, 
+need [commercial support](https://blog.liquidbytes.net/contact/) or just want to say hello.
