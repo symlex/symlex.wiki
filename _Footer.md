@@ -1,0 +1,1 @@
+This Wiki contains information mainly targeted to contributors. Our complete framework documentation can be found on **[docs.symlex.org](https://docs.symlex.org/en/latest/)**.
