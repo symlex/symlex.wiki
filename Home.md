@@ -15,6 +15,7 @@ Issues labeled [help wanted](https://github.com/symlex/symlex/labels/help%20want
   + [[Code Quality]] - what quality means to us and how we measure it
   + [[Documentation]] - godoc and docs.photoprism.org
 + [[Infrastructure]] - infrastructure overview and domains
++ [[Related]] - information and links to related projects
 + [[FAQ]] - frequently asked questions
 
 ## Questions? ##
