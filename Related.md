@@ -1,0 +1,3 @@
+- [Symfony 4: Performance out of the Box](http://fabien.potencier.org/symfony4-performance.html) - Fabien Potencier
+- [Symfony Components](https://symfony.com/components) - Documentation
+- [PHPixie](https://phpixie.com/) - a PHP framework
