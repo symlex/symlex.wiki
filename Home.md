@@ -4,6 +4,8 @@ Since we are already pretty much feature-complete for our own needs, it is well 
 Issues labeled [help wanted](https://github.com/symlex/symlex/labels/help%20wanted) /
 [easy](https://github.com/symlex/symlex/labels/easy) can be good (first) contributions otherwise.
 
+[![Follow us on Twitter](https://img.shields.io/twitter/follow/symlexphp.svg?style=social)](https://twitter.com/symlexphp)
+
 ## Developer Guide ☕️ ##
 
 + [[Getting Started]] - information necessary to get you started as contributor
